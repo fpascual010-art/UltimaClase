@@ -1,0 +1,7 @@
+{
+  "name": "northwind",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
